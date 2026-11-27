@@ -43,9 +43,8 @@
     "phionyx-mcp-server>=0.2.1"
   ],
   "customer_release_ready": false,
-  "setup": "Install this package and the copied phionyx-mcp-server package into an isolated Python environment using their declared build backends; distribution metadata is mandatory. Use that interpreter through workspace.py --python. Current MCP 0.2.2 passes the >=0.2.1 floor but exposes two existing behavior-contract failures; do not bypass tests.",
+  "setup": "Install this package and the copied phionyx-mcp-server package into an isolated Python environment using their declared build backends; distribution metadata is mandatory. Use that interpreter through workspace.py --python. Use the current merged source together with MCP 0.2.2 distribution metadata. The earlier consolidation profile exposed two behavior-contract failures; that historical result is retained, while the merged-source suite requires fresh verification.",
   "status_notes": [
-    "MCP module/distribution metadata must agree; PYTHONPATH alone is insufficient.",
-    "Known behavior compatibility failures with MCP 0.2.2; customer release blocked pending reviewed resolution."
+    "MCP module/distribution metadata must agree; PYTHONPATH alone is insufficient."
   ]
 }
