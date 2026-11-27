@@ -17,3 +17,10 @@ venv/
 .idea/
 .vscode/
 *.swp
+
+# Phionyx local engineering artifacts
+/engineering-results/
+/.engineering-venv/
+__pycache__/
+.pytest_cache/
+*.pyc
