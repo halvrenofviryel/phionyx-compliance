@@ -1,6 +1,6 @@
 # phionyx-compliance — engineering architecture
 
-Private consolidation inspection: 27 November 2026. Existing normative and
+Source consolidation inspection: 27 November 2026. Existing normative and
 historical documents retain their versions; this is a current developer map.
 
 v0.1.1 read-only evidence-to-framework draft report adapter over RGE v0.2 chains.
